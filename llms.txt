@@ -19,11 +19,11 @@ Over two decades I have worked across web agencies, hosting providers, and start
 
 ## Experience
 
-- **2019 – present:** Cabify — Staff Software Engineer (Fintech)
-- **2018 – 2019:** Barkibu — Senior Software Engineer
+- **2019 – present:** [Cabify](https://cabify.com) — Staff Software Engineer (Fintech)
+- **2018 – 2019:** [Barkibu](https://www.barkibu.com) — Senior Software Engineer
 - **2017 – 2018:** GamersWalk — Software Engineer
 - **2016 – 2017:** A Navalla Suiza — Lead Developer
-- **2008 – 2016:** Dinahosting — Head of Web Development
+- **2008 – 2016:** [Dinahosting](https://dinahosting.com) — Head of Web Development
 - **2005 – 2008:** Earlier roles — Web Developer (Círculo Gacela & Freelance)
 
 ## Education
