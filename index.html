@@ -6,8 +6,19 @@
   <title>Edu Salguero — Staff Software Engineer</title>
   <meta name="description" content="Eduardo Salguero López — Staff Software Engineer at Cabify with 20 years of experience in backend engineering and distributed systems. Based in Galicia, Spain.">
   <meta name="author" content="Eduardo Salguero López">
+  <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://edusalguero.com/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.dataset.theme = saved;
+        }
+      } catch (e) {}
+    })();
+  </script>
 
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Edu Salguero — Staff Software Engineer">
@@ -59,21 +70,27 @@
 <body>
   <main class="page">
     <header class="hero">
-      <div class="hero-identity">
-        <img
-          class="avatar"
-          src="https://avatars.githubusercontent.com/u/7685257?v=4"
-          alt="Edu Salguero"
-          width="76"
-          height="76"
-          loading="eager"
-          decoding="async"
-        >
-        <div class="hero-heading">
-          <h1>Edu Salguero</h1>
-          <p class="legal-name">Eduardo Salguero López</p>
-          <p class="role">Staff Software Engineer at Cabify <span class="sep" aria-hidden="true">·</span> Galicia, Spain</p>
+      <div class="hero-top">
+        <div class="hero-identity">
+          <img
+            class="avatar"
+            src="https://avatars.githubusercontent.com/u/7685257?v=4"
+            alt="Edu Salguero"
+            width="76"
+            height="76"
+            loading="eager"
+            decoding="async"
+          >
+          <div class="hero-heading">
+            <h1>Edu Salguero</h1>
+            <p class="legal-name">Eduardo Salguero López</p>
+            <p class="role">Staff Software Engineer at Cabify <span class="sep" aria-hidden="true">·</span> Galicia, Spain</p>
+          </div>
         </div>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch color theme" title="Switch color theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
       </div>
       <p class="lead">
         20 years designing and building backend software and distributed systems—focused on clarity, reliability, and engineering decisions that hold up over time.
@@ -88,6 +105,9 @@
         </p>
         <p>
           Over two decades I've worked across web agencies, hosting providers, and startups—including co-founding hosting4devs—before joining Cabify in 2019, where I work on backend architecture and technical direction in the Fintech group.
+        </p>
+        <p>
+          Lately I've been bringing the same engineering habits—clear boundaries, explicit specifications, and automated verification—into agentic software development.
         </p>
       </div>
     </section>
@@ -250,5 +270,36 @@
       <p>Eduardo Salguero López · Galicia, Spain</p>
     </footer>
   </main>
+  <script>
+    (function () {
+      var btn = document.getElementById("theme-toggle");
+      if (!btn) return;
+      var root = document.documentElement;
+      var mq = window.matchMedia("(prefers-color-scheme: dark)");
+
+      function currentTheme() {
+        if (root.dataset.theme === "light" || root.dataset.theme === "dark") {
+          return root.dataset.theme;
+        }
+        return mq.matches ? "dark" : "light";
+      }
+
+      function syncLabel() {
+        var next = currentTheme() === "dark" ? "light" : "dark";
+        var label = "Switch to " + next + " mode";
+        btn.setAttribute("aria-label", label);
+        btn.setAttribute("title", label);
+      }
+
+      btn.addEventListener("click", function () {
+        var next = currentTheme() === "dark" ? "light" : "dark";
+        root.dataset.theme = next;
+        try { localStorage.setItem("theme", next); } catch (e) {}
+        syncLabel();
+      });
+
+      syncLabel();
+    })();
+  </script>
 </body>
 </html>

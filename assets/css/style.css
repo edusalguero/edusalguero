@@ -14,7 +14,7 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --bg: #111315;
     --surface: #181b1f;
     --surface-hover: #1f242a;
@@ -25,6 +25,18 @@
     --accent: #7cb5dd;
     --accent-hover: #a5d0ef;
   }
+}
+
+:root[data-theme="dark"] {
+  --bg: #111315;
+  --surface: #181b1f;
+  --surface-hover: #1f242a;
+  --ink: #ededeb;
+  --ink-secondary: #b4b8c0;
+  --ink-muted: #7f8694;
+  --border: #252930;
+  --accent: #7cb5dd;
+  --accent-hover: #a5d0ef;
 }
 
 *,
@@ -59,10 +71,71 @@ body {
   padding-bottom: 2.5rem;
 }
 
+.hero-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
 .hero-identity {
   display: flex;
   align-items: center;
   gap: 1.25rem;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--ink-muted);
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.theme-toggle svg {
+  width: 17px;
+  height: 17px;
+}
+
+.theme-toggle .icon-sun {
+  display: none;
+}
+
+.theme-toggle .icon-moon {
+  display: block;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme-toggle .icon-sun {
+    display: block;
+  }
+
+  :root:not([data-theme="light"]) .theme-toggle .icon-moon {
+    display: none;
+  }
+}
+
+:root[data-theme="dark"] .theme-toggle .icon-sun {
+  display: block;
+}
+
+:root[data-theme="dark"] .theme-toggle .icon-moon {
+  display: none;
+}
+
+.theme-toggle:hover,
+.theme-toggle:focus-visible {
+  background: var(--surface);
+  border-color: var(--accent);
+  color: var(--accent);
+  outline: none;
 }
 
 .avatar {
