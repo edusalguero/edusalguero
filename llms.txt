@@ -1,0 +1,42 @@
+# Edu Salguero (Eduardo Salguero López)
+
+> Staff Software Engineer at Cabify with 20 years of experience in backend engineering and distributed systems. Based in Galicia, Spain.
+
+## About
+
+I specialize in backend development and software architecture. I focus on building systems that are readable, resilient under failure, and grounded in the actual problem they need to solve—weighing technical elegance against real delivery and maintenance cost.
+
+Over two decades I have worked across web agencies, hosting providers, and startups (including co-founding hosting4devs) before joining Cabify in 2019, where I work on backend architecture and technical direction in the Fintech group. Lately I have been applying the same engineering habits—clear boundaries, explicit specifications, and automated verification—to agentic software development.
+
+## Talks & Writing
+
+- [Veciños invasores (AtlanticaConf 2025, with Pablo Villot Guisán, GL)](https://pretalx.com/atlanticaconf-2025/talk/CEHKNN/): Designing distributed systems that coexist well through SLIs/SLOs/SLAs and resilience patterns.
+- [Hexagonal Architecture (Hiberus TechTalks 2022, ES)](https://www.20minutos.es/noticia/4999591/0/la-arquitectura-hexagonal-reune-en-hiberus-a-los-mejores-profesionales-del-sector-para-contar-su-experiencia/): Practical lessons from applying hexagonal architecture in production systems.
+- [The Cabify engineering stack (2020 edition, Cabify Tech, EN)](https://cabify.tech/engineering/the-cabify-engineering-stack-2020-edition/): Introductory look at the architecture and tooling behind Cabify's platform.
+- [Models for describing software architecture (Medium 2019, ES)](https://medium.com/@edusalguero/modelos-para-la-descripcion-de-la-arquitectura-de-sistemas-software-c63f5c94f537): Viewpoint-based architectural documentation for complex software systems.
+- [Hexagonal Architecture (Medium 2018, ES)](https://medium.com/@edusalguero/arquitectura-hexagonal-59834bb44b7f): Core concepts and boundaries of ports and adapters.
+- [Distributed Systems — 5-part series (Medium 2018, ES)](https://medium.com/@edusalguero/sistemas-distribuidos-caracterizacion-modelado-comunicacion-tiempo-2c1f85f4e67a): Characterization, modeling, communication, and time in distributed systems.
+
+## Experience
+
+- **2019 – present:** Cabify — Staff Software Engineer (Fintech)
+- **2018 – 2019:** Barkibu — Senior Software Engineer
+- **2017 – 2018:** GamersWalk — Software Engineer
+- **2016 – 2017:** A Navalla Suiza — Lead Developer
+- **2008 – 2016:** Dinahosting — Head of Web Development
+- **2005 – 2008:** Earlier roles — Web Developer (Círculo Gacela & Freelance)
+
+## Education
+
+- **2017 – 2021:** MSc in Computer Science — Universitat Oberta de Catalunya
+- **2012 – 2017:** BSc in Computer Science (Software Engineering) — Universitat Oberta de Catalunya
+- **2001 – 2005:** Technical Engineering in Computer Science — Universidade da Coruña
+
+## Links
+
+- Website: https://edusalguero.com/
+- GitHub: https://github.com/edusalguero
+- LinkedIn: https://www.linkedin.com/in/edusalguero/
+- Bluesky: https://bsky.app/profile/edusalguero.bsky.social
+- X: https://x.com/edusalguero
+- Medium: https://medium.com/@edusalguero
